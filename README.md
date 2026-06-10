@@ -59,22 +59,3 @@ php -S localhost:8081
 2. Você será automaticamente direcionado para o painel de **Setup** do Banco de Dados.
 3. Clique em **"Executar Configuração do Banco ⚡"**. O script executará o arquivo `schema.sql`, criando as tabelas, carregando as views, ativando as triggers e inserindo dados de testes iniciais.
 4. Pronto! O projeto está 100% configurado para a sua apresentação.
-
----
-
-## 👨‍🏫 Script de Apresentação sugerido para o Professor
-
-1. **Dashboard & Relatórios Customizados (Pesquisa Interativa):**
-   - Mostre como o usuário pode selecionar quais colunas deseja ver marcando as checkboxes e filtrando por notas ou status.
-   - Mostre o console azul que exibe na tela o comando `SQL` exato que foi disparado contra a View `vw_relatorio_matriculas`. Isso é excelente para mostrar conhecimento de banco!
-   - Clique em "Exportar para CSV" e abra no Excel para mostrar a formatação correta.
-2. **Visualizar a Trigger de Limite de Vagas em Ação:**
-   - Acesse **Cursos** e edite a capacidade do curso "Desenvolvimento Mobile com Flutter" para apenas `1` vaga (ou crie um curso novo com 1 vaga).
-   - Matricule o aluno "Artur Medeiros" nesse curso. A matrícula funcionará.
-   - Tente matricular a aluna "Camila Silva" no mesmo curso. A tela exibirá um alerta vermelho chamando a atenção para a falha impedida pela trigger `trg_atualiza_vagas_curso`.
-3. **Visualizar a Trigger de Auditoria:**
-   - Vá em **Matrículas** e lance uma nota (ex: `9.5`) para qualquer matrícula.
-   - Volte para o **Dashboard** e aponte para o log de auditoria no final da página. O registro com a ação de lançamento de nota e a situação estará listado lá de forma automática e instantânea.
-4. **Importação via CSV:**
-   - Acesse **Importar CSV**, baixe a planilha modelo.
-   - Faça o upload dela para cadastrar múltiplos alunos de uma só vez, demonstrando transações SQL no código PHP.
